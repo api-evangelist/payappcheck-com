@@ -1,0 +1,29 @@
+aid: payappcheck-com
+name: PayAppCheck
+description: 'PayAppCheck is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/payappcheck-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://payappcheck.com/api
+- type: Documentation
+  url: https://payappcheck.com/api
+x-submission-notes: 'Reads US construction pay applications (G702/G703-style PDF or Excel) and returns
+  the figures as JSON, with every total worked out again and the ones that do not tie marked. OpenAPI
+  file: https://api.payappcheck.com/openapi/v1.json'
+x-submission-probe: root 200, docs/OpenAPI 200, checked 2026-12-30
